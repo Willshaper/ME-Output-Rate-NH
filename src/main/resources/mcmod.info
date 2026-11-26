@@ -2,7 +2,7 @@
   {
     "modid": "meoutputrate",
     "name": "ME Output Rate",
-    "description": "Sets the refresh time that newly placed GregTech Output Buses (ME) and Output Hatches (ME) start with, from a config file that /meoutputrate reload re-reads in game. Server-side; clients do not need it.",
+    "description": "Sets the refresh time that newly placed GregTech Output Buses (ME) and Output Hatches (ME) start with. Set it in game with /meoutputrate item|fluid|both <seconds>, or in the config file. Server-side; clients do not need it.",
     "version": "${modVersion}",
     "mcversion": "1.7.10",
     "authorList": [
