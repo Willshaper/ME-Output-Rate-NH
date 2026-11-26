@@ -37,7 +37,8 @@ public final class MEOutputRateConfig {
     public static synchronized void load() {
         Configuration config = new Configuration(file);
         read(config);
-        if (config.hasChanged()) config.save();
+        // Always written: Forge doesn't read comments back, so this is what refreshes them after a mod update.
+        config.save();
     }
 
     /**

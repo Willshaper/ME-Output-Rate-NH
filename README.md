@@ -10,8 +10,7 @@ game or in a config file.
 **Server-side only.** The refresh time is stored and used by the server, so install the mod there. Clients don't need
 it and can join with or without it. In singleplayer, put it in your own `mods` folder.
 
-Requires a GregTech version with the refresh time setting (GTNH 2.9.1 and later). On older versions the mod loads
-and does nothing.
+Requires GTNH 2.9.0 or later.
 
 ## Download
 

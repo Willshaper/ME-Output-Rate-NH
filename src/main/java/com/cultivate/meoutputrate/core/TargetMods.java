@@ -5,7 +5,7 @@ import com.gtnewhorizon.gtnhmixins.builders.TargetModBuilder;
 
 public enum TargetMods implements ITargetMod {
 
-    // The base class only exists in GregTech versions that have the refresh time setting.
+    // The shared base class of GregTech's ME output bus and hatch, which holds the refresh time.
     GT_ME_OUTPUT(new TargetModBuilder()
         .setTargetClass("gregtech.common.tileentities.machines.outputme.base.MTEHatchOutputMEBase"));
 
